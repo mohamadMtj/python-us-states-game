@@ -7,7 +7,7 @@ image = "blank_states_img.gif"
 screen.addshape(image)
 turtle.shape(image)
 
-data = pandas.read_csv("50_states.csv ")
+data = pandas.read_csv("50_states.csv")
 all_state = data.state.to_list()
 guessed_state = []
 
