@@ -69,7 +69,7 @@ all_state = data.state.to_list()
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/yourusername/python-us-states-game.git
+git clone https://github.com/mohamadMtj/python-us-states-game.git
 ```
 
 ### 2. Navigate to the project
